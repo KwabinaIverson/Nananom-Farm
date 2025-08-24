@@ -1,0 +1,7 @@
+@Nananom_Farm_HostAddress = http://localhost:5197
+
+GET {{Nananom_Farm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+POST {{Nananom_Farm_HostAddress}}/api/v1/users/create
+Content-Type: application/json
